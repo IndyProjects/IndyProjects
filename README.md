@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Indy
 
-<!--
-**IndyProjects/IndyProjects** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a developer wtih a working interest across:
 
-Here are some ideas to get you started:
+- 🤖 Artificial Intelligence & Machine Learning
+- 📊 Finance & Quantitative Models
+- 🎮 Game Development
+- 🌐 Web Applications
+- ⚛️ Quantum Computing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My Current Focus
+Building real-world projects that combine performance, clean architecture, and research-level depth particularly leveraging artificial intelligence.
+
+## 📂 Project Areas
+- AI Systems & Deep Learning
+- Financial Modeling & Trading Tools
+- Games & Simulations
+- Full-Stack Web Platforms
+- Quantum Algorithms & Experiments
+
+## 📫 Connect
+GitHub: https://github.com/IndyProjects
+
+This is temp
